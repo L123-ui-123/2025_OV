@@ -1,5 +1,5 @@
 
-
+set.seed(1234)
 unicox<-tumor_surv_exp
 outTab=data.frame()
 for(i in colnames(unicox[ , 4:ncol(unicox)])){
@@ -856,6 +856,7 @@ loaded via a namespace (and not attached):
 [229] bslib_0.8.0                 pillar_1.10.0              
 [231] magick_2.8.5                locfit_1.5-9.10            
 [233] jsonlite_2.0.0              GetoptLong_1.0.5  
+
 
 
 
